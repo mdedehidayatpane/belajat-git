@@ -1,2 +1,2 @@
-# belajat-git
+# belajar-git
 Repository latihan pertama saya di GitHub
